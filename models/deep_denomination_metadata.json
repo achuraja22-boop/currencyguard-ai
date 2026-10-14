@@ -1,0 +1,32 @@
+{
+  "classes": [
+    "fifty_new",
+    "fifty_old",
+    "five_hundred",
+    "hundred_new",
+    "hundred_old",
+    "ten_new",
+    "ten_old",
+    "twenty_new",
+    "twenty_old",
+    "two_hundred",
+    "two_thousand"
+  ],
+  "class_to_idx": {
+    "fifty_new": 0,
+    "fifty_old": 1,
+    "five_hundred": 2,
+    "hundred_new": 3,
+    "hundred_old": 4,
+    "ten_new": 5,
+    "ten_old": 6,
+    "twenty_new": 7,
+    "twenty_old": 8,
+    "two_hundred": 9,
+    "two_thousand": 10
+  },
+  "test_accuracy": 83.77,
+  "total_samples": 770,
+  "feature_dim": 576,
+  "backbone": "mobilenet_v3_small"
+}

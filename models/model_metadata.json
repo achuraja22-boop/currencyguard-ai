@@ -1,0 +1,472 @@
+{
+  "dataset_info": {
+    "total_samples": 1372,
+    "authentic_samples": 762,
+    "counterfeit_samples": 610,
+    "features": [
+      "variance",
+      "skewness",
+      "kurtosis",
+      "entropy"
+    ]
+  },
+  "models": {
+    "random_forest": {
+      "name": "Random Forest Classifier",
+      "accuracy": 99.42,
+      "precision": 98.7,
+      "recall": 100.0,
+      "f1_score": 99.35,
+      "roc_auc": 99.99,
+      "confusion_matrix": [
+        [
+          189,
+          2
+        ],
+        [
+          0,
+          152
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.4013
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.4145
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.5921
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.6908
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.7039
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.7368
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.7895
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.7961
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.8158
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.8421
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.9013
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.9079
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.9211
+        },
+        {
+          "fpr": 0.0105,
+          "tpr": 0.9934
+        },
+        {
+          "fpr": 0.0105,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0209,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0419,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0838,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0942,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.1047,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.1414,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.1885,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.2408,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "feature_importance": {
+        "variance": 0.5541,
+        "skewness": 0.2407,
+        "kurtosis": 0.1506,
+        "entropy": 0.0546
+      },
+      "use_scaled": false
+    },
+    "xgboost": {
+      "name": "XGBoost Classifier",
+      "accuracy": 100.0,
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1_score": 100.0,
+      "roc_auc": 100.0,
+      "confusion_matrix": [
+        [
+          191,
+          0
+        ],
+        [
+          0,
+          152
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0395
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.1382
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.2434
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.3092
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.3553
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.4408
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.5526
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.5987
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.7171
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.7697
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.9868
+        },
+        {
+          "fpr": 0.0524,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0995,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.1623,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.2304,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.267,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.4188,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.534,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.644,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.7225,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.7853,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.8429,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.911,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "feature_importance": {
+        "variance": 0.5554999709129333,
+        "skewness": 0.25270000100135803,
+        "kurtosis": 0.14259999990463257,
+        "entropy": 0.04919999837875366
+      },
+      "use_scaled": false
+    },
+    "svm": {
+      "name": "Support Vector Machine (RBF Kernel)",
+      "accuracy": 100.0,
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1_score": 100.0,
+      "roc_auc": 100.0,
+      "confusion_matrix": [
+        [
+          191,
+          0
+        ],
+        [
+          0,
+          152
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0066
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0052,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0157,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0576,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0681,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.2723,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.2827,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "feature_importance": {},
+      "use_scaled": true
+    },
+    "logistic_regression": {
+      "name": "Logistic Regression",
+      "accuracy": 97.38,
+      "precision": 94.41,
+      "recall": 100.0,
+      "f1_score": 97.12,
+      "roc_auc": 99.98,
+      "confusion_matrix": [
+        [
+          182,
+          9
+        ],
+        [
+          0,
+          152
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0066
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.9868
+        },
+        {
+          "fpr": 0.0105,
+          "tpr": 0.9868
+        },
+        {
+          "fpr": 0.0105,
+          "tpr": 0.9934
+        },
+        {
+          "fpr": 0.0209,
+          "tpr": 0.9934
+        },
+        {
+          "fpr": 0.0262,
+          "tpr": 0.9934
+        },
+        {
+          "fpr": 0.0262,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0366,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0471,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0576,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0681,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "feature_importance": {
+        "variance": 0.3316,
+        "skewness": 0.3401,
+        "kurtosis": 0.3119,
+        "entropy": 0.0164
+      },
+      "use_scaled": true
+    },
+    "mlp_neural_network": {
+      "name": "Multi-Layer Perceptron (Neural Net)",
+      "accuracy": 97.38,
+      "precision": 94.41,
+      "recall": 100.0,
+      "f1_score": 97.12,
+      "roc_auc": 100.0,
+      "confusion_matrix": [
+        [
+          182,
+          9
+        ],
+        [
+          0,
+          152
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0066
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0105,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0209,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0314,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0419,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0628,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.0733,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "feature_importance": {},
+      "use_scaled": true
+    }
+  }
+}
