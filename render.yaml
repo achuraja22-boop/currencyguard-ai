@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: currencyguard-ai-flask
+    runtime: docker
+    dockerfilePath: ./Dockerfile.flask
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"
+      - key: MALLOC_ARENA_MAX
+        value: "2"
+      - key: STREAMLIT_AGENT_URL
+        value: https://currencyguard-ai.streamlit.app
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GOOGLE_API_KEY
+        sync: false

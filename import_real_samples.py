@@ -29,48 +29,46 @@ SELECTED_SAMPLES = [
 
 def import_real_samples():
     imported = []
-    
+
     for item in SELECTED_SAMPLES:
-        folder = os.path.join(DATASET_ROOT, item["class"])
-        if not os.path.exists(folder):
-            continue
-            
-        img_files = sorted(glob.glob(os.path.join(folder, "*.jpg")) + glob.glob(os.path.join(folder, "*.png")))
-        if not img_files:
-            continue
-            
-        idx = min(item["idx"], len(img_files) - 1)
-        src_path = img_files[idx]
-        
-        img = cv2.imread(src_path)
-        if img is None:
-            continue
-            
-        h, w = img.shape[:2]
-        # Auto-rotate if vertical (smartphone camera orientation)
-        if h > w:
-            img = cv2.rotate(img, cv2.ROTATE_90_CLOCKWISE)
-            h, w = img.shape[:2]
-            
-        # Resize to standard preview max dimension if exceptionally huge
-        if max(h, w) > 1200:
-            scale = 1200.0 / max(h, w)
-            img = cv2.resize(img, (int(w * scale), int(h * scale)), interpolation=cv2.INTER_AREA)
-
-        out_filename = f"real_{item['class']}_{idx}.jpg"
+        out_filename = f"real_{item['class']}_{item['idx']}.jpg"
         out_path = os.path.join(TARGET_DIR, out_filename)
-        cv2.imwrite(out_path, img)
+        folder = os.path.join(DATASET_ROOT, item["class"])
 
-        imported.append({
-            "id": f"real_{item['class']}_{idx}",
-            "name": item["name"],
-            "denomination": item["denom"],
-            "is_authentic": True,
-            "filename": f"real_dataset/{out_filename}",
-            "url": f"/static/samples/real_dataset/{out_filename}",
-            "badge": "Genuine Camera",
-            "description": f"Real-world camera photograph of authentic Indian Rupee from user dataset ({item['class']})."
-        })
+        if os.path.exists(folder):
+            img_files = sorted(glob.glob(os.path.join(folder, "*.jpg")) + glob.glob(os.path.join(folder, "*.png")))
+            if img_files:
+                idx = min(item["idx"], len(img_files) - 1)
+                src_path = img_files[idx]
+                out_filename = f"real_{item['class']}_{idx}.jpg"
+                out_path = os.path.join(TARGET_DIR, out_filename)
+
+                img = cv2.imread(src_path)
+                if img is not None:
+                    h, w = img.shape[:2]
+                    # Auto-rotate if vertical (smartphone camera orientation)
+                    if h > w:
+                        img = cv2.rotate(img, cv2.ROTATE_90_CLOCKWISE)
+                        h, w = img.shape[:2]
+
+                    # Resize to standard preview max dimension if exceptionally huge
+                    if max(h, w) > 1200:
+                        scale = 1200.0 / max(h, w)
+                        img = cv2.resize(img, (int(w * scale), int(h * scale)), interpolation=cv2.INTER_AREA)
+
+                    cv2.imwrite(out_path, img)
+
+        if os.path.exists(out_path):
+            imported.append({
+                "id": f"real_{item['class']}_{item['idx']}",
+                "name": item["name"],
+                "denomination": item["denom"],
+                "is_authentic": True,
+                "filename": f"real_dataset/{out_filename}",
+                "url": f"/static/samples/real_dataset/{out_filename}",
+                "badge": "Genuine Camera",
+                "description": f"Real-world camera photograph of authentic Indian Rupee from user dataset ({item['class']})."
+            })
 
     print(f"Successfully imported {len(imported)} real banknote photos to {TARGET_DIR}")
     return imported

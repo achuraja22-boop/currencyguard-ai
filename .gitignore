@@ -2,5 +2,21 @@ __pycache__/
 *.py[cod]
 *$py.class
 venv/
+.venv/
 .env
 .DS_Store
+
+# Datasets, archives, installers, presentations, and scratch artifacts
+archive (2)/
+archive (2).zip
+*.pptx
+*.msi
+*.zip
+*.ipynb
+download.jpg
+scratch/
+.agents/
+templates/m4
+templates/portfolio-main/
+static/uploads/*
+!static/uploads/.gitkeep

@@ -485,13 +485,15 @@ body {
 
 .scanner-grid {
   display: grid;
-  grid-template-columns: 1fr 1.35fr;
+  grid-template-columns: minmax(360px, 1fr) minmax(520px, 1.5fr);
   gap: 24px;
+  align-items: start;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 992px) {
   .scanner-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
 }
 

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "10_real_1",
+    "name": "\u20b910 Banknote \u2014 Genuine Specimen 1",
+    "denomination": "10",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_10_real_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_10_real_1.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b910 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "10_real_2",
+    "name": "\u20b910 Banknote \u2014 Genuine Specimen 2",
+    "denomination": "10",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_10_real_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_10_real_2.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b910 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "10_fake_1",
+    "name": "\u20b910 Banknote \u2014 Counterfeit Specimen 1",
+    "denomination": "10",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_10_fake_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_10_fake_1.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b910 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "10_fake_2",
+    "name": "\u20b910 Banknote \u2014 Counterfeit Specimen 2",
+    "denomination": "10",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_10_fake_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_10_fake_2.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b910 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "20_real_1",
+    "name": "\u20b920 Banknote \u2014 Genuine Specimen 1",
+    "denomination": "20",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_20_real_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_20_real_1.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b920 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "20_real_2",
+    "name": "\u20b920 Banknote \u2014 Genuine Specimen 2",
+    "denomination": "20",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_20_real_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_20_real_2.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b920 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "20_fake_1",
+    "name": "\u20b920 Banknote \u2014 Counterfeit Specimen 1",
+    "denomination": "20",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_20_fake_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_20_fake_1.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b920 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "20_fake_2",
+    "name": "\u20b920 Banknote \u2014 Counterfeit Specimen 2",
+    "denomination": "20",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_20_fake_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_20_fake_2.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b920 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "50_real_1",
+    "name": "\u20b950 Banknote \u2014 Genuine Specimen 1",
+    "denomination": "50",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_50_real_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_50_real_1.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b950 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "50_real_2",
+    "name": "\u20b950 Banknote \u2014 Genuine Specimen 2",
+    "denomination": "50",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_50_real_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_50_real_2.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b950 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "50_fake_1",
+    "name": "\u20b950 Banknote \u2014 Counterfeit Specimen 1",
+    "denomination": "50",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_50_fake_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_50_fake_1.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b950 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "50_fake_2",
+    "name": "\u20b950 Banknote \u2014 Counterfeit Specimen 2",
+    "denomination": "50",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_50_fake_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_50_fake_2.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b950 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "100_real_1",
+    "name": "\u20b9100 Banknote \u2014 Genuine Specimen 1",
+    "denomination": "100",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_100_real_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_100_real_1.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b9100 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "100_real_2",
+    "name": "\u20b9100 Banknote \u2014 Genuine Specimen 2",
+    "denomination": "100",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_100_real_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_100_real_2.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b9100 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "100_fake_1",
+    "name": "\u20b9100 Banknote \u2014 Counterfeit Specimen 1",
+    "denomination": "100",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_100_fake_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_100_fake_1.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b9100 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "100_fake_2",
+    "name": "\u20b9100 Banknote \u2014 Counterfeit Specimen 2",
+    "denomination": "100",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_100_fake_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_100_fake_2.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b9100 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "200_real_1",
+    "name": "\u20b9200 Banknote \u2014 Genuine Specimen 1",
+    "denomination": "200",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_200_real_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_200_real_1.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b9200 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "200_real_2",
+    "name": "\u20b9200 Banknote \u2014 Genuine Specimen 2",
+    "denomination": "200",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_200_real_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_200_real_2.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b9200 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "200_fake_1",
+    "name": "\u20b9200 Banknote \u2014 Counterfeit Specimen 1",
+    "denomination": "200",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_200_fake_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_200_fake_1.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b9200 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "200_fake_2",
+    "name": "\u20b9200 Banknote \u2014 Counterfeit Specimen 2",
+    "denomination": "200",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_200_fake_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_200_fake_2.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b9200 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "500_real_1",
+    "name": "\u20b9500 Banknote \u2014 Genuine Specimen 1",
+    "denomination": "500",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_500_real_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_500_real_1.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b9500 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "500_real_2",
+    "name": "\u20b9500 Banknote \u2014 Genuine Specimen 2",
+    "denomination": "500",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_500_real_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_500_real_2.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b9500 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "500_fake_1",
+    "name": "\u20b9500 Banknote \u2014 Counterfeit Specimen 1",
+    "denomination": "500",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_500_fake_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_500_fake_1.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b9500 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "500_fake_2",
+    "name": "\u20b9500 Banknote \u2014 Counterfeit Specimen 2",
+    "denomination": "500",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_500_fake_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_500_fake_2.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b9500 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "2000_real_1",
+    "name": "\u20b92000 Banknote \u2014 Genuine Specimen 1",
+    "denomination": "2000",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_2000_real_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_2000_real_1.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b92000 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "2000_real_2",
+    "name": "\u20b92000 Banknote \u2014 Genuine Specimen 2",
+    "denomination": "2000",
+    "is_authentic": true,
+    "filename": "all_denominations/specimen_inr_2000_real_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_2000_real_2.jpg",
+    "badge": "Genuine",
+    "description": "Official Reserve Bank of India \u20b92000 banknote from dataset (archive 1)."
+  },
+  {
+    "id": "2000_fake_1",
+    "name": "\u20b92000 Banknote \u2014 Counterfeit Specimen 1",
+    "denomination": "2000",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_2000_fake_1.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_2000_fake_1.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b92000 banknote sample with anomalous wavelet patterns."
+  },
+  {
+    "id": "2000_fake_2",
+    "name": "\u20b92000 Banknote \u2014 Counterfeit Specimen 2",
+    "denomination": "2000",
+    "is_authentic": false,
+    "filename": "all_denominations/specimen_inr_2000_fake_2.jpg",
+    "url": "/static/samples/all_denominations/specimen_inr_2000_fake_2.jpg",
+    "badge": "Counterfeit",
+    "description": "Forged/counterfeit \u20b92000 banknote sample with anomalous wavelet patterns."
+  }
+]

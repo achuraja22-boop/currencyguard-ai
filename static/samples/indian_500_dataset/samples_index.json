@@ -1,0 +1,82 @@
+[
+  {
+    "id": "indian_real_500_1",
+    "name": "INR 500 Real Note #1 (Indian Dataset)",
+    "denomination": "500",
+    "is_authentic": true,
+    "filename": "indian_500_dataset/indian_real_500_1.jpg",
+    "url": "/static/samples/indian_500_dataset/indian_real_500_1.jpg",
+    "badge": "Genuine 500",
+    "description": "Genuine Indian 500 Rupee camera specimen from dataset (IMG-20250717-WA0005.jpg)."
+  },
+  {
+    "id": "indian_real_500_2",
+    "name": "INR 500 Real Note #2 (Indian Dataset)",
+    "denomination": "500",
+    "is_authentic": true,
+    "filename": "indian_500_dataset/indian_real_500_2.jpg",
+    "url": "/static/samples/indian_500_dataset/indian_real_500_2.jpg",
+    "badge": "Genuine 500",
+    "description": "Genuine Indian 500 Rupee camera specimen from dataset (IMG-20250717-WA0005_rot_pos.jpg)."
+  },
+  {
+    "id": "indian_real_500_3",
+    "name": "INR 500 Real Note #3 (Indian Dataset)",
+    "denomination": "500",
+    "is_authentic": true,
+    "filename": "indian_500_dataset/indian_real_500_3.jpg",
+    "url": "/static/samples/indian_500_dataset/indian_real_500_3.jpg",
+    "badge": "Genuine 500",
+    "description": "Genuine Indian 500 Rupee camera specimen from dataset (IMG-20250717-WA0005_rot_neg.jpg)."
+  },
+  {
+    "id": "indian_real_500_4",
+    "name": "INR 500 Real Note #4 (Indian Dataset)",
+    "denomination": "500",
+    "is_authentic": true,
+    "filename": "indian_500_dataset/indian_real_500_4.jpg",
+    "url": "/static/samples/indian_500_dataset/indian_real_500_4.jpg",
+    "badge": "Genuine 500",
+    "description": "Genuine Indian 500 Rupee camera specimen from dataset (IMG-20250717-WA0005_illum.jpg)."
+  },
+  {
+    "id": "indian_fake_500_1",
+    "name": "INR 500 Fake Note #1 (Indian Dataset)",
+    "denomination": "500",
+    "is_authentic": false,
+    "filename": "indian_500_dataset/indian_fake_500_1.jpg",
+    "url": "/static/samples/indian_500_dataset/indian_fake_500_1.jpg",
+    "badge": "Counterfeit 500",
+    "description": "Counterfeit Indian 500 Rupee specimen from dataset (61nlqvpl-dL._UF10001000_QL80_.jpg)."
+  },
+  {
+    "id": "indian_fake_500_2",
+    "name": "INR 500 Fake Note #2 (Indian Dataset)",
+    "denomination": "500",
+    "is_authentic": false,
+    "filename": "indian_500_dataset/indian_fake_500_2.jpg",
+    "url": "/static/samples/indian_500_dataset/indian_fake_500_2.jpg",
+    "badge": "Counterfeit 500",
+    "description": "Counterfeit Indian 500 Rupee specimen from dataset (61nlqvpl-dL._UF10001000_QL80__rot_pos.jpg)."
+  },
+  {
+    "id": "indian_fake_500_3",
+    "name": "INR 500 Fake Note #3 (Indian Dataset)",
+    "denomination": "500",
+    "is_authentic": false,
+    "filename": "indian_500_dataset/indian_fake_500_3.jpg",
+    "url": "/static/samples/indian_500_dataset/indian_fake_500_3.jpg",
+    "badge": "Counterfeit 500",
+    "description": "Counterfeit Indian 500 Rupee specimen from dataset (61nlqvpl-dL._UF10001000_QL80__rot_neg.jpg)."
+  },
+  {
+    "id": "indian_fake_500_4",
+    "name": "INR 500 Fake Note #4 (Indian Dataset)",
+    "denomination": "500",
+    "is_authentic": false,
+    "filename": "indian_500_dataset/indian_fake_500_4.jpg",
+    "url": "/static/samples/indian_500_dataset/indian_fake_500_4.jpg",
+    "badge": "Counterfeit 500",
+    "description": "Counterfeit Indian 500 Rupee specimen from dataset (61nlqvpl-dL._UF10001000_QL80__illum.jpg)."
+  }
+]

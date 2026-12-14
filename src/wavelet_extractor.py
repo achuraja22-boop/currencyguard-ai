@@ -56,10 +56,10 @@ class WaveletFeatureExtractor:
         # Concatenate detailed sub-bands (Horizontal, Vertical, Diagonal)
         details = np.concatenate([cH.flatten(), cV.flatten(), cD.flatten()])
 
-        # Calculate higher-order statistical moments
+        # Calculate higher-order statistical moments with NaN/Inf protection
         raw_variance = float(np.var(details))
-        raw_skewness = float(stats.skew(details))
-        raw_kurtosis = float(stats.kurtosis(details))
+        raw_skewness = float(np.nan_to_num(stats.skew(details), nan=0.0, posinf=10.0, neginf=-10.0))
+        raw_kurtosis = float(np.nan_to_num(stats.kurtosis(details), nan=0.0, posinf=20.0, neginf=-20.0))
 
         # Calculate Shannon entropy from normalized grayscale histogram
         hist, _ = np.histogram(gray_resized, bins=256, range=(0, 256), density=True)
